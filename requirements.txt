@@ -1,0 +1,5 @@
+ultralytics
+PySide2
+opencv-python
+numpy
+torch

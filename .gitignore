@@ -1,0 +1,56 @@
+# Ambiente
+.env
+.env.local
+.env.production
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Modelos (pesos grandes - nao versionar)
+*.pt
+*.onnx
+*.trt
+*.engine
+*.weights
+*.torchscript
+
+# Dados
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+datasets/
+data/images/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Icone
+*.ico
+
+# Claude Code
+.claude/
+
+# Guia interno (nao necessario no repo)
+guia_compliance_agpl_github.md
